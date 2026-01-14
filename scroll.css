@@ -47,7 +47,7 @@
         padding: 2px;
         
         border-radius: 10px; /*parent border-r + padding*/
-        animation:spin 4s linear infinite;
+        animation:spin 3.5s linear infinite;
     }
     .newBorder::before{
         filter: blur(8px);
