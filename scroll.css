@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities; 
+
+
+@layer utilities{
+    .scrollbar::-webkit-scrollbar {
+        height: auto;
+        width: 5px;
+    }
+
+    .scrollbar::-webkit-scrollbar-thumb {
+        background: #d1d5db;
+        border-radius: 100vh;
+    }
+
+    .scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #9ca3af;
+    }
+
+    .scrollbarMenu::-webkit-scrollbar-track {
+    margin-top: 70px;
+}
+
+    .newBorder{
+        position: relative;
+        isolation: isolate;
+    }
+
+    @property --angle{
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+    }
+
+    .newBorder::after, .newBorder::before{
+        content: '';
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        box-sizing: content-box;
+        background-image: conic-gradient(from var(--angle),#6b7280,#d1d5db,#d1d5db,#6b7280);
+        top: 50%;
+        left: 50%;
+        translate: -50% -50%;
+        z-index: -1;
+        padding: 2px;
+        
+        border-radius: 10px; /*parent border-r + padding*/
+        animation:spin 4s linear infinite;
+    }
+    .newBorder::before{
+        filter: blur(8px);
+        opacity: 0.5;
+    }
+    @keyframes spin {
+        from{
+            --angle:0deg;
+        }
+        to{
+            --angle:360deg;
+        }
+    }
+
+                /*
+                conic-gradient(from var(--angle),transparent 70%,#6b7280)
+
+                #d1d5db
+                after:content-['']
+                after:absolute
+                after:h-full
+                after:w-full
+                after:box-content
+                after:bg-[conic-gradient(#d1d5db,#6b7280,#6b7280,#d1d5db)]
+                after:top-1/2
+                after:left-1/2
+                after:-translate-x-1/2
+                after:-translate-y-1/2
+                after:z-[-1]
+                after:p-[4px]
+                after:rounded-lg*/
+}

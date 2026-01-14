@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="system.js"></script>
+    <link href="scroll.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-gray-300 to-gray-500 flex justify-center items-center">
+    <!--- Left Side -->
+    <div class="w-1/2 h-screen justify-center items-center flex">
+        <div class="w-[95vh] h-[97vh] bg-white rounded-lg shadow-lg">
+            <div class="">
+
+                <div class="after:box-content">
+                    <div id="menu" class=" bg-white overflow-y-scroll h-[96dvh] rounded-lg scrollbar scrollbarMenu">
+
+                        <h1 class="text-3xl pt-4 pl-4 pb-3 flex gap-3 sticky top-0 bg-white bg-opacity-20 backdrop-blur-lg"><svg fill="#000000" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                            width="40px" height="40px" viewBox="0 0 100 100" enable-background="new 0 0 100 100" xml:space="preserve">
+                            <g>
+                                <path d="M17.563,30.277h0.012c0,1.245,1.004,2.254,2.246,2.267v0.002h60.359v-0.001c1.248-0.006,2.259-1.018,2.259-2.268h0.01
+                                    l0-10.459h0c-0.002-1.251-1.017-2.265-2.269-2.265l0,0H19.821v0c0,0,0,0,0,0c-1.253,0-2.269,1.017-2.269,2.269
+                                    c0,0.039,0.01,0.076,0.012,0.115L17.563,30.277z"/>
+                                <path d="M80.179,42.504L80.179,42.504H19.821v0c0,0,0,0,0,0c-1.253,0-2.269,1.017-2.269,2.269c0,0.039,0.01,0.076,0.012,0.115
+                                    l0,10.34h0.012c0,1.245,1.004,2.254,2.246,2.267v0.002h60.359v-0.001c1.248-0.006,2.259-1.018,2.259-2.268h0.01l0-10.459h0
+                                    C82.446,43.518,81.431,42.504,80.179,42.504z"/>
+                                <path d="M80.179,67.454L80.179,67.454H19.821l0,0c0,0,0,0,0,0c-1.253,0-2.269,1.017-2.269,2.269c0,0.039,0.01,0.076,0.012,0.115
+                                    l0,10.34h0.012c0,1.245,1.004,2.254,2.246,2.267v0.002h60.359v-0.001c1.248-0.006,2.259-1.019,2.259-2.269h0.01l0-10.459h0
+                                    C82.446,68.468,81.431,67.454,80.179,67.454z"/>
+                            </g>
+                            </svg>รายการอาหารทั้งหมด
+                        </h1>
+
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--- Right Side -->
+    <div class=" w-1/2 h-screen justify-center items-center overflow-y-auto flex static">
+        <div class=" w-[95vh] h-[97vh] bg-white rounded-lg shadow-lg">
+            <div class="m-4 px-1 overflow-y-scroll overflow-x-visible h-[96dvh] scrollbar">
+                <h1 class="text-3xl flex gap-3 mb-3"><svg fill="#000000" width="40px" height="40px" viewBox="0 0 256 256" id="Flat" xmlns="http://www.w3.org/2000/svg">
+  <path d="M100,216a20,20,0,1,1-20-20A19.9999,19.9999,0,0,1,100,216Zm84-20a20,20,0,1,0,20,20A19.9999,19.9999,0,0,0,184,196ZM233.252,75.29639l-24.1123,84.3955A28.12,28.12,0,0,1,182.2168,180H81.7832a28.12029,28.12029,0,0,1-26.92285-20.30713L30.81445,75.53271c-.04687-.15234-.09082-.30517-.13183-.46044L21.80566,44H12a12,12,0,0,1,0-24H24.82227A20.08558,20.08558,0,0,1,44.05273,34.50537L51.33691,60h170.377A11.99959,11.99959,0,0,1,233.252,75.29639ZM205.80566,84H58.19434l19.74218,69.09863A4.01838,4.01838,0,0,0,81.7832,156H182.2168a4.01824,4.01824,0,0,0,3.84668-2.90186Z"/>
+</svg>ตะกร้าสินค้า</h1>
+                                                                                    <!-- border-4 border-gray-300-->
+            <div class="after:box-content newBorder ">
+                <div id="orderedList" class="overflow-y-scroll h-[36vh] p-1 bg-white rounded-lg scrollbar">
+
+                    
+
+                </div>
+            </div>
+
+                <div class="border-b w-full h-1 bg-gray-300 mt-7 mb-3 rounded-lg"></div>
+
+                <div class="flex gap-2">
+                    <h1 class=" text-xl">จำนวนรายการ:</h1>
+                    <div class="ml-auto lg:text-right text-center pr-4">
+                        <h2 class=" text-xl" ><span id="allFoodQuantity"></span></h2>
+                    </div>
+                </div>
+
+                <div class="flex gap-2">
+                    <h1 class=" text-xl">จำนวนสินค้า:</h1>
+                    <div class="ml-auto lg:text-right text-center pr-4">
+                        <h2 class=" text-xl" ><span id="foodAmount"></span></h2>
+                    </div>
+                </div>
+
+                <div class="border-t w-full h-1 bg-gray-300 mt-3 mb-7 rounded-lg"></div>
+
+                <div class="flex gap-2 lg:mb-10 mb-5">
+                    <h1 class=" lg:text-3xl text-xl font-bold">ราคารวม:</h1>
+                    <div class="ml-auto lg:text-right text-center pr-4">
+                        <h2 class=" lg:text-3xl text-xl font-bold"><span id="totalBill"></span></h2>
+                    </div>
+                </div>
+                
+                <div class="flex lg:flex-col flex-row-reverse gap-2 scrollbar"> 
+                    <button class="rounded-lg lg:w-full h-auto w-1/2 p-2 bg-emerald-300 border-emerald-300 hover:bg-emerald-400 hover:border-emerald-400 relative" >ชำระเงิน</button>
+                    <!--bg-green-300 border-green-300 hover:bg-green-400 hover:border-green-400 -->
+                    <button onclick="deleteAll()" class=" rounded-lg lg:w-full h-auto w-1/2 p-2 bg-rose-300 border-rose-300 hover:bg-rose-400 hover:border-rose-400 relative flex justify-center" ><?xml version="1.0" encoding="utf-8"?>
+    <svg fill="#000000" width="25px" height="25px" viewBox="-3 -2 24 24" xmlns="http://www.w3.org/2 000/svg" preserveAspectRatio="xMinYMin" class="jam jam-trash self-center"><path d='M6 2V1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1h4a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2h-.133l-.68 10.2a3 3 0 0 1-2.993 2.8H5.826a3 3 0 0 1-2.993-2.796L2.137 7H2a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h4zm10 2H2v1h14V4zM4.141 7l.687 10.068a1 1 0 0 0 .998.932h6.368a1 1 0 0 0 .998-.934L13.862 7h-9.72zM7 8a1 1 0 0 1 1 1v7a1 1 0 0 1-2 0V9a1 1 0 0 1 1-1zm4 0a1 1 0 0 1 1 1v7a1 1 0 0 1-2 0V9a1 1 0 0 1 1-1z'/></svg>ล้างตะกร้า</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
