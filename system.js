@@ -14,7 +14,7 @@ var totalBillCost = 0;
 
 function order(food) {
     var list = document.getElementById("orderedList");
-    //เอาไปไว้หลังสุด หากเข้าorderedListครั้งแรก
+    //เติมเข้าตะกร้า
     if (foodList[food].quantity === 0) {
         foodAmount++
         displayFoodAmount();
@@ -79,12 +79,12 @@ function displayFoodAmount() {
     showFoodAmount.innerText = foodAmount;
 }
 
-function addHiddenAndFixFoodAmount(foodIndex) {
+function fixFoodAmountAndDeleteCard(foodIndex) {
     var list = document.getElementById("orderedList");
     var foodID = document.getElementById(foodList[foodIndex].name);
     if (foodList[foodIndex].quantity === 0 && list.contains(foodID)) {
         foodAmount--;
-        console.log("remove?")
+        console.log("remove "+foodID)
         list.removeChild(foodID);
     } else {
         console.log("done")
@@ -109,11 +109,11 @@ function displayDataService(foodIndex) {
     if (typeof foodIndex === 'undefined') {
         for (var i = 0; i < foodList.length; i++) {
             console.log("start fix " + i);
-            addHiddenAndFixFoodAmount(i);
+            fixFoodAmountAndDeleteCard(i);
         }
     }
     else if (typeof foodIndex === 'number') {
-        addHiddenAndFixFoodAmount(foodIndex);
+        fixFoodAmountAndDeleteCard(foodIndex);
     }
     displayFoodQuantity();
     displayFoodAmount();
