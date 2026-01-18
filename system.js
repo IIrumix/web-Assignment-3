@@ -4,7 +4,9 @@ let foodList = [
     { name: "ต้มยำกุ้ง", type: "ของแกง", price: 120, quantity: 0, imageURL: "https://s359.kapook.com/pagebuilder/bfc6a9f5-2465-4c9b-84dc-d090e6b78d85.jpg" },
     { name: "แกงเขียวหวาน", type: "ของแกง", price: 120, quantity: 0, imageURL: "https://s359.kapook.com/pagebuilder/6ac2ddd1-f67b-44f2-bd0a-fd4ab888efd6.jpg" },
     { name: "ส้มตำ", type: "ยำ", price: 50, quantity: 0, imageURL: "https://media.komchadluek.net/uploads/images/contents/w1024/2024/06/jHaQTejmGpJ3RMBuolPK.webp?x-image-process=style/lg-webp" },
-    { name: "ลอดช่อง", type: "ของหวาน", price: 30, quantity: 0, imageURL: "https://dessertsmate.com/wp-content/uploads/2023/10/157-%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%B0%E0%B8%97%E0%B8%B4-%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%99%E0%B8%B8%E0%B9%88%E0%B8%A1-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%B0%E0%B8%97%E0%B8%B4%E0%B8%AB%E0%B8%AD%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%99.jpg" }
+    { name: "ลอดช่อง", type: "ของหวาน", price: 30, quantity: 0, imageURL: "https://dessertsmate.com/wp-content/uploads/2023/10/157-%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%B0%E0%B8%97%E0%B8%B4-%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B8%84%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%99%E0%B8%B8%E0%B9%88%E0%B8%A1-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%B0%E0%B8%97%E0%B8%B4%E0%B8%AB%E0%B8%AD%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%99.jpg" },
+    { name: "ไก่ทอด",type:"ของทอด",price:30, quantity:0, imageURL: "https://www.maggi.co.th/sites/default/files/srh_recipes/4b051eacaae96a9a7ea48a119a04d31f.jpg"}
+
 ];
 
 let orderedList = [];
