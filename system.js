@@ -26,7 +26,6 @@ function order(food) {
     foodList[food].quantity += 1;
     orderedList.push(foodList[food]);
 
-    /*foodID.classList.remove("hidden");*/
     foodData(food);
 
     displayFoodQuantity();
